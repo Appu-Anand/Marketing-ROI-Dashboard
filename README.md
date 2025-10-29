@@ -184,13 +184,6 @@ Clean typography hierarchy for better readability
 🧩 Folder Contents
 FileDescriptionMarketing ROI.pdfDashboard export (Power BI report)marketing_data.csvDataset used for analysis (if shareable)README.mdDocumentation (this file)
 
-🧑‍💻 Author
-[Your Name]
-Data Analyst | Power BI Developer
-📧 [your_email@example.com]
-🔗 [LinkedIn profile link]
-🌐 [GitHub Profile URL]
-
 🏷 Tags
 PowerBI  DataAnalytics  Marketing ROI Dashboard  DAX
 
